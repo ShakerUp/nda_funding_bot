@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+authorized_users.txt
+venv/
+env/
+.idea/
+.vscode/
